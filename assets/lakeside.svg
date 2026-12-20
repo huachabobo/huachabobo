@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" width="1440" height="540" shape-rendering="crispEdges" role="img"><title>huachabobo · Wuxi · Sunset</title>
 <style>.fine{opacity:.69}
 .blink,.transient{opacity:0}.night{opacity:0}.dusk{opacity:1}
-@media (prefers-reduced-motion:no-preference){
 .transient{opacity:1}
 @keyframes night{0%{opacity:0}13%{opacity:0}35%{opacity:1}70%{opacity:1}94%{opacity:0}100%{opacity:0}}
 @keyframes dusk{0%{opacity:1}13%{opacity:1}35%{opacity:0}70%{opacity:0}94%{opacity:1}100%{opacity:1}}
@@ -159,7 +158,6 @@
 .closePetal0{animation:closePetal0 12s linear -0.25s infinite}
 .closePetal1{animation:closePetal1 12s linear -4.35s infinite}
 .closePetal2{animation:closePetal2 12s linear -8.45s infinite}
-}
 </style>
 <defs><linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#302e73"/><stop offset="0.25" stop-color="#5451a1"/><stop offset="0.48" stop-color="#9673be"/><stop offset="0.68" stop-color="#ea92ac"/><stop offset="0.84" stop-color="#ffb392"/><stop offset="1" stop-color="#ffdb9e"/></linearGradient><linearGradient id="midnight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1139"/><stop offset="0.25" stop-color="#15255b"/><stop offset="0.5" stop-color="#27458c"/><stop offset="0.73" stop-color="#457ac0"/><stop offset="1" stop-color="#b8b6d9"/></linearGradient><radialGradient id="sunGlow"><stop offset=".25" stop-color="#ffda95" stop-opacity=".95"/><stop offset=".62" stop-color="#ffda95" stop-opacity=".36"/><stop offset="1" stop-color="#ffda95" stop-opacity="0"/></radialGradient><radialGradient id="moonGlow"><stop offset=".25" stop-color="#78dcff" stop-opacity=".95"/><stop offset=".62" stop-color="#78dcff" stop-opacity=".36"/><stop offset="1" stop-color="#78dcff" stop-opacity="0"/></radialGradient><linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcb9a"/><stop offset="0.14" stop-color="#eb97a1"/><stop offset="0.4" stop-color="#a87ab4"/><stop offset="0.68" stop-color="#615bae"/><stop offset="1" stop-color="#413f88"/></linearGradient><linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6eaada"/><stop offset="0.14" stop-color="#4883be"/><stop offset="0.4" stop-color="#2e4799"/><stop offset="0.68" stop-color="#242973"/><stop offset="1" stop-color="#181553"/></linearGradient><radialGradient id="fire"><stop stop-color="#ffbb57" stop-opacity=".9"/><stop offset="1" stop-color="#ffae33" stop-opacity="0"/></radialGradient></defs><rect x="-80" y="0" width="640" height="128" fill="url(#sunset)"/><g class="night"><rect x="-80" y="0" width="640" height="128" fill="url(#midnight)"/></g>
 <g class="skyCam"><path fill="#8174c7" d="M191 0h1v1H191zM19 1h1v1H19zM384 1h1v1H384zM106 3h1v1H106zM287 4h1v1H287zM248 6h1v1H248zM325 7h1v1H325zM217 8h1v1H217zM162 12h1v1H162zM351 12h1v1H351zM40 14h1v1H40zM282 15h1v1H282zM312 15h1v1H312zM22 17h1v1H22zM277 18h1v1H277zM431 18h1v1H431zM289 26h1v1H289zM393 29h1v1H393zM313 30h1v1H313zM159 31h1v1H159zM34 37h1v1H34zM353 43h1v1H353zM300 44h1v1H300zM307 54h1v1H307zM302 64h1v1H302z"/>

@@ -1,8 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huachabobo/huachabobo/main/assets/moonrise-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/huachabobo/huachabobo/main/assets/lakeside-still.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huachabobo/huachabobo/main/assets/moonrise.svg?v=cinema1" />
-  <img src="https://raw.githubusercontent.com/huachabobo/huachabobo/main/assets/lakeside.svg?v=cinema1" width="100%" alt="huachabobo · 无锡湖畔的日落与月升，三花猫守着一杯热茶，看帆船从塔影旁驶过。" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huachabobo/huachabobo/main/assets/moonrise.svg?v=cinema2" />
+  <img src="https://raw.githubusercontent.com/huachabobo/huachabobo/main/assets/lakeside.svg?v=cinema2" width="100%" alt="huachabobo · 无锡湖畔的日落与月升，三花猫守着一杯热茶，看帆船从塔影旁驶过。" />
 </picture>
 
 ### 你好，我是花茶。
